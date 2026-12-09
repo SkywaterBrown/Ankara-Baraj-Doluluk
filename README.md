@@ -29,9 +29,9 @@
 ## Son Veri
 ```json
 {
-  "timestamp": "2026-12-09T01:45:40.709660+00:00",
-  "tarih_aski": "7.12.2026",
-  "toplam_doluluk": 36.63,
-  "aktif_doluluk": 29.25
+  "timestamp": "2026-12-09T23:19:11.693384+00:00",
+  "tarih_aski": "8.12.2026",
+  "toplam_doluluk": 36.58,
+  "aktif_doluluk": 29.19
 }
 ```
