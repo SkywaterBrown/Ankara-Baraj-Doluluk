@@ -3509,7 +3509,13 @@
       "tarih_aski": "9.12.2026",
       "toplam_doluluk": 36.54,
       "aktif_doluluk": 29.15
+    },
+    {
+      "timestamp": "2026-12-11T07:59:27.868428+00:00",
+      "tarih_aski": "10.12.2026",
+      "toplam_doluluk": 36.49,
+      "aktif_doluluk": 29.09
     }
   ],
-  "son_guncelleme": "2026-12-10T14:13:46.573414+00:00"
+  "son_guncelleme": "2026-12-11T07:59:27.868428+00:00"
 }
